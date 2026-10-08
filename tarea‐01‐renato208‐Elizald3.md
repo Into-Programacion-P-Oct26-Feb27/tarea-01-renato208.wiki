@@ -98,11 +98,11 @@ Investigar información básica sobre diferentes lenguajes de programación y ap
 |---|---|
 | Año de creación | 1970 |
 | Creador o institución | Niklaus Wirth |
-| ¿Para qué fue creado? | Para enseñar programación estructurada y abarcar varias aplicaciones |
-| Característica principal | |
-| ¿Para qué se utiliza actualmente? | |
-| ¿Se sigue utilizando? | Sí / No. Explique brevemente |
-| Ejemplo de uso | |
+| ¿Para qué fue creado? | Para enseñar programación estructurada ya que abarca varias aplicaciones |
+| Característica principal | Su sistema de tipos de datos fuerte y estático, junto con estructuras de programación claras. |
+| ¿Para qué se utiliza actualmente? | Se usa para el ámbito educativo, el mantenimiento de sistemas y el desarrollo de software de escritorio |
+| ¿Se sigue utilizando? | Sí, pero de una manera más reducida |
+| Ejemplo de uso | La compañia Ghisler Software GmbH |
 
 ### - COBOL
 
