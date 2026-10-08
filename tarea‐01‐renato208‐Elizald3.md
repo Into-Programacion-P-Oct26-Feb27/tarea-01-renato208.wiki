@@ -6,7 +6,7 @@
 
 ## Objetivo
 Investigar información básica sobre diferentes lenguajes de programación y aprender a **buscar, comparar y verificar información en Internet**.
-## Lenguajes a investigar
+## Lenguajes de programación
 ### - Python
 
 | Aspecto | Información |
@@ -119,7 +119,6 @@ Investigar información básica sobre diferentes lenguajes de programación y ap
 
 
 ## Fuentes de información
-Para cada lenguaje consulte **registre las fuentes usadas**.
 
 ### Python
 - Nombre de la fuente.
