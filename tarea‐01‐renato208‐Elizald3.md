@@ -72,10 +72,10 @@ Investigar información básica sobre diferentes lenguajes de programación y ap
 
 | Aspecto | Información |
 |---|---|
-| Año de creación | 1993 - 1995 |
+| Año de creación | 1993 |
 | Creador o institución | Yukihiro "Matz" Matsumoto |
-| ¿Para qué fue creado? | Para mejorar la programación orientada a objetos y que esta sea más flexible ya que combina ideas de varios lenguajes como Perl, Smalltalk, Lips y Ada |
-| Característica principal | Se caracteriza por su orientación a objetos y su sintaxis simple y expresiva |
+| ¿Para qué fue creado? | Para crear un lenguaje flexible y orientado a objetos, combinando ideas otros lenguajes como Perl, Smalltalk, Lips y Ada |
+| Característica principal | Lenguaje orientado a objetos con una sintaxis sencilla y expresiva |
 | ¿Para qué se utiliza actualmente? | Se usa principalmente para crear aplicaciones web y servidores  |
 | ¿Se sigue utilizando? | Sí, debido a su facilidad y su ecosistema activo de bibliotecas y frameworks  |
 | Ejemplo de uso | Es usado por el sitio de reservas Airbnb  |
@@ -84,12 +84,12 @@ Investigar información básica sobre diferentes lenguajes de programación y ap
 
 | Aspecto | Información |
 |---|---|
-| Año de creación | 1954 - 1957 |
-| Creador o institución | Jonh Backus |
+| Año de creación | FORTRAN 1954 - 1957 / FORTRAN 90 1991 |  
+| Creador o institución | Jonh Backus y un equipo de IMB |
 | ¿Para qué fue creado? | Facilitar la programación científica y matemática, y evitar la escritura compleja de un computador  |
-| Característica principal | Gran capacidad para realizar cálculos numéricos y cientificos |
-| ¿Para qué se utiliza actualmente? | Computación científica, ingeniería, simuladores investigación y analisis numericos |
-| ¿Se sigue utilizando? | Sí, pero de una manera más especializada en los procesamientos numericos  |
+| Característica principal | Gran capacidad para realizar cálculos numéricos y científicos |
+| ¿Para qué se utiliza actualmente? | Para computación científica, ingeniería, simuladores investigación y análisis numéricos |
+| ¿Se sigue utilizando? | Sí, pero de una manera más especializada en los procesamientos numéricos  |
 | Ejemplo de uso | Es usado por la NASA o empresas meteorológicas |
 
 ### - Pascal
@@ -98,23 +98,23 @@ Investigar información básica sobre diferentes lenguajes de programación y ap
 |---|---|
 | Año de creación | 1970 |
 | Creador o institución | Niklaus Wirth |
-| ¿Para qué fue creado? | Para enseñar programación estructurada ya que abarca varias aplicaciones |
+| ¿Para qué fue creado? | Para enseñar programación estructurada y también ser aplicado en varios programas |
 | Característica principal | Su sistema de tipos de datos fuerte y estático, junto con estructuras de programación claras. |
 | ¿Para qué se utiliza actualmente? | Se usa para el ámbito educativo, el mantenimiento de sistemas y el desarrollo de software de escritorio |
-| ¿Se sigue utilizando? | Sí, pero de una manera más reducida |
-| Ejemplo de uso | La compañia Ghisler Software GmbH |
+| ¿Se sigue utilizando? | Sí, aunque de manera más reducida, principalmente mediante variantes como Object Pascal y Delphi |
+| Ejemplo de uso | Es usado por "Total Commander" un administrador de archivos para Windows desarrollado por Ghisler Software GmbH  |
 
 ### - COBOL
 
 | Aspecto | Información |
 |---|---|
 | Año de creación | 1959 - 1960 |
-| Creador o institución |  |
-| ¿Para qué fue creado? | |
-| Característica principal | |
-| ¿Para qué se utiliza actualmente? | |
-| ¿Se sigue utilizando? | Sí / No. Explique brevemente |
-| Ejemplo de uso | |
+| Creador o institución | CODASYL |
+| ¿Para qué fue creado? | Para la programación orientada a aplicaciones empresariales y el procesamiento de datos |
+| Característica principal | Tiene una buena capacidad para manejar cálculos decimales con precisión y grandes volúmenes de datos |
+| ¿Para qué se utiliza actualmente? | Para sistemas financieros, bancos, gobiernos, seguros y grandes sistemas empresariales |
+| ¿Se sigue utilizando? | Sí, debido a su capacidad de manejar grandes cantidades de datos y transacciones |
+| Ejemplo de uso | Es usado mayormente por bancos |
 
 
 
@@ -144,6 +144,8 @@ Para cada lenguaje consulte **registre las fuentes usadas**.
 ### FORTRAN / FORTRAN 90
 - Nombre de la fuente. IBM
 - Enlace. https://www.ibm.com/history/fortran
+- Nombre de la fuente. FORTRAN
+- Enlace. https://fortran-lang.org/es/
 ### Pascal
 - Nombre de la fuente. ETHzurich
 - Enlace. https://inf.ethz.ch/department/history/meilensteine-forschung/50years-pascal.html
@@ -152,28 +154,19 @@ Para cada lenguaje consulte **registre las fuentes usadas**.
 - Enlace. https://www.ibm.com/es-es/think/topics/cobol
 
 
-## Uso de Inteligencia Artificial
-Puede utilizar herramientas como ChatGPT, Gemini o Copilot para orientarse.
-Sin embargo:
-> **La IA no será considerada una fuente de información.**
-Los datos utilizados en el trabajo deben verificarse mediante páginas web, documentación oficial, universidades, organizaciones u otras fuentes confiables.
-
 
 ## Preguntas finales
 Responda con sus propias palabras:
-1. ¿Cuál es el lenguaje más antiguo de los investigados?
+### 1. ¿Cuál es el lenguaje más antiguo de los investigados?
+El lenguaje más antiguo es FORTRAN, creado en la década de 1950 para facilitar la programación de cálculos científicos y matematicos.
 
-2. ¿Cuál es el lenguaje más reciente?
+### 2. ¿Cuál es el lenguaje más reciente?
+El lenguaje más reciente es Ruby, creado en 1993 con la finalidad de que sea un lenguaje flexible, sencillo y orientado a objetos.
 
-3. ¿Por qué cree que lenguajes antiguos como COBOL o FORTRAN todavía se utilizan?
+### 3. ¿Por qué cree que lenguajes antiguos como COBOL o FORTRAN todavía se utilizan?
+Aun se utilizan porque son estables, confiables y eficientes para determinadas tareas. Ademas, muchos sistemas antiguos aun funcionan con estos lenguajes y reemplazarlos seria algo costoso y complicado.
 
-4. ¿Cómo comprobó que la información encontrada era confiable?
+### 4. ¿Cómo comprobó que la información encontrada era confiable?
+Comprobé la información comparándola con diferentes fuentes confiables de internet, como IBM, ISO y sitios oficiales de los lenguajes de programación. 
 
 
-## Entrega
-El trabajo debe ser entregado en una wiki en el presente repositorio
-## Importante
-El nombre de su repositorio deberá ser con el siguiente formato
-* **tarea-01-usergithub**
-Ejemplo
-* **tarea-01-reroes**
