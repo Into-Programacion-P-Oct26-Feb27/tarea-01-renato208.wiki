@@ -13,7 +13,7 @@ Investigar información básica sobre diferentes lenguajes de programación y ap
 |---|---|
 | Año de creación | 1991 |
 | Creador o institución | Guido van Rossum |
-| ¿Para qué fue creado? | Para hacer que la programación sea más intuitiva y divertida |
+| ¿Para qué fue creado? | Para hacer que la programación sea más intuitiva y fácil |
 | Característica principal | Tiene una sintaxis sencilla y legible |
 | ¿Para qué se utiliza actualmente? | Para el análisis de datos, el desarrollo web, el aprendizaje automático y la ciberseguridad |
 | ¿Se sigue utilizando? | Sí, porque es fácil de aprender y tiene muchas aplicaciones |
