@@ -11,61 +11,61 @@ Investigar información básica sobre diferentes lenguajes de programación y ap
 
 | Aspecto | Información |
 |---|---|
-| Año de creación | |
-| Creador o institución | |
-| ¿Para qué fue creado? | |
-| Característica principal | |
-| ¿Para qué se utiliza actualmente? | |
-| ¿Se sigue utilizando? | Sí / No. Explique brevemente |
-| Ejemplo de uso | |
+| Año de creación | 1991 |
+| Creador o institución | Guido van Rossum |
+| ¿Para qué fue creado? | Para hacer que la programación sea más intuitiva y divertida |
+| Característica principal | Tiene una sintaxis sencilla y legible |
+| ¿Para qué se utiliza actualmente? | Para el análisis de datos, el desarrollo web, el aprendizaje automático y la ciberseguridad |
+| ¿Se sigue utilizando? | Sí, porque es fácil de aprender y tiene muchas aplicaciones |
+| Ejemplo de uso | Se usa para analizar datos, realizar cálculos y crear simulaciones en empresas como Spotify |
 
 ### - Java
 
 | Aspecto | Información |
 |---|---|
-| Año de creación | |
-| Creador o institución | |
-| ¿Para qué fue creado? | |
-| Característica principal | |
-| ¿Para qué se utiliza actualmente? | |
-| ¿Se sigue utilizando? | Sí / No. Explique brevemente |
-| Ejemplo de uso | |
+| Año de creación | 1995 |
+| Creador o institución | James Gosling - Empresa Sun Microsystems |
+| ¿Para qué fue creado? | Desarrollar programas para dispositivos electrónicos y sistemas integrados, buscando que el mismo programa pudiera ejecutarse en diferentes dispositivos  |
+| Característica principal | Tiene un propósito general, se orienta a objetos y es multiplataforma |
+| ¿Para qué se utiliza actualmente? | Se utiliza para desarrollar aplicaciones empresariales, aplicaciones Android, sistemas web, servidores, programas de escritorio y sistemas de gran escala |
+| ¿Se sigue utilizando? | Sí, porque es estable, multiplataforma y cuenta con muchas herramientas y bibliotecas |
+| Ejemplo de uso | El desarrollo de sistemas bancarios, aplicaciones empresariales y servidores que procesan grandes cantidades de información |
 
 ### - C
 
 | Aspecto | Información |
 |---|---|
-| Año de creación | |
-| Creador o institución | |
-| ¿Para qué fue creado? | |
-| Característica principal | |
-| ¿Para qué se utiliza actualmente? | |
-| ¿Se sigue utilizando? | Sí / No. Explique brevemente |
-| Ejemplo de uso | |
+| Año de creación | 1972 |
+| Creador o institución | Dennis Ritchie |
+| ¿Para qué fue creado? | Para desarrollar el sistema operativo Unix y facilitar la programación de sistemas |
+| Característica principal | Permite tener un mayor control sobre la memoria y los recursos del computador |
+| ¿Para qué se utiliza actualmente? | Para desarrollar sistemas operativos, controladores, sistemas embebidos, programas de bajo nivel y software que necesita un alto rendimiento |
+| ¿Se sigue utilizando? | Sí, porque es rápido, eficiente y permite trabajar directamente con los recursos del hardware |
+| Ejemplo de uso | En el desarrollo de sistemas operativos, como partes del núcleo de Linux, además de programas para microcontroladores y dispositivos electrónicos |
 
 ### - C++
 
 | Aspecto | Información |
 |---|---|
-| Año de creación | |
-| Creador o institución | |
-| ¿Para qué fue creado? | |
-| Característica principal | |
-| ¿Para qué se utiliza actualmente? | |
-| ¿Se sigue utilizando? | Sí / No. Explique brevemente |
-| Ejemplo de uso | |
+| Año de creación | 1979 |
+| Creador o institución | Bjarne Stroustrup |
+| ¿Para qué fue creado? | Para ampliar el lenguaje C incorporando características de programación orientada a objetos |
+| Característica principal | Es multiparadigma, permite programar usando programación orientada a objetos y programación estructurada. |
+| ¿Para qué se utiliza actualmente? | Para crear programas rápidos y efectivos, especialmente en videojuegos, robótica y sistemas informáticos |
+| ¿Se sigue utilizando? | Sí, porque es rápido, eficiente y permite tener un mayor control sobre los recursos del computador |
+| Ejemplo de uso | En automóviles para programar sistemas electrónicos de los vehículos |
 
 ### - PHP
 
 | Aspecto | Información |
 |---|---|
-| Año de creación | |
-| Creador o institución | |
-| ¿Para qué fue creado? | |
-| Característica principal | |
-| ¿Para qué se utiliza actualmente? | |
-| ¿Se sigue utilizando? | Sí / No. Explique brevemente |
-| Ejemplo de uso | |
+| Año de creación | 1994 |
+| Creador o institución | Rasmus Lerdorf |
+| ¿Para qué fue creado? | Inicialmente para registrar y gestionar las visitas a tu pagina web. Después evolucionó para el desarrollo de paginas web dinámicas |
+| Característica principal | Es de código abierto y puede integrarse con HTML |
+| ¿Para qué se utiliza actualmente? | Para desarrollar páginas web dinámicas, aplicaciones web y sistemas con bases de datos  |
+| ¿Se sigue utilizando? | Sí, porque es practico, rentable y compatible con muchos sistemas y plataformas web |
+| Ejemplo de uso | Se usa en Wikipedia para permitir la creación y edición de artículos mediante su plataforma MediaWiki |
 
 ### - Ruby
 
@@ -121,20 +121,26 @@ Investigar información básica sobre diferentes lenguajes de programación y ap
 ## Fuentes de información
 
 ### Python
-- Nombre de la fuente.
-- Enlace.
+- Nombre de la fuente. Python Institute
+- Enlace. https://pythoninstitute.org/about-python
 ### Java
-- Nombre de la fuente.
-- Enlace.
+- Nombre de la fuente. Aula21
+- Enlace. https://www.cursosaula21.com/que-es-java/
+- Nombre de la fuente. Java
+- Enlace. https://www.java.com/es/download/help/whatis_java.html
 ### C
-- Nombre de la fuente.
-- Enlace.
+- Nombre de la fuente. OpenWebinars
+- Enlace. https://openwebinars.net/blog/que-es-c/
 ### C++
-- Nombre de la fuente.
-- Enlace.
+- Nombre de la fuente. Workana
+- Enlace. https://i.workana.com/glosario/que-es-c/
+- Nombre de la fuente. Perforce
+- Enlace. https://www.perforce.com/blog/qac/misra-cpp-history
 ### PHP
-- Nombre de la fuente.
-- Enlace.
+- Nombre de la fuente. PHP
+- Enlace. https://www.php.net/manual/es/history.php.php
+- Nombre de la fuente. PHP
+- Enlace. https://www.php.net/whatisphp
 ### Ruby
 - Nombre de la fuente. Oracle
 - Enlace. https://www.oracle.com/latam/developer/what-is-ruby-for-developers/
@@ -157,7 +163,7 @@ Investigar información básica sobre diferentes lenguajes de programación y ap
 ## Preguntas finales
 Responda con sus propias palabras:
 ### 1. ¿Cuál es el lenguaje más antiguo de los investigados?
-El lenguaje más antiguo es FORTRAN, creado en la década de 1950 para facilitar la programación de cálculos científicos y matematicos.
+El lenguaje más antiguo es FORTRAN, creado en la década de 1950 para facilitar la programación de cálculos científicos y matemáticos.
 
 ### 2. ¿Cuál es el lenguaje más reciente?
 El lenguaje más reciente es Ruby, creado en 1993 con la finalidad de que sea un lenguaje flexible, sencillo y orientado a objetos.
@@ -166,6 +172,6 @@ El lenguaje más reciente es Ruby, creado en 1993 con la finalidad de que sea un
 Aun se utilizan porque son estables, confiables y eficientes para determinadas tareas. Ademas, muchos sistemas antiguos aun funcionan con estos lenguajes y reemplazarlos seria algo costoso y complicado.
 
 ### 4. ¿Cómo comprobó que la información encontrada era confiable?
-Comprobé la información comparándola con diferentes fuentes confiables de internet, como IBM, ISO y sitios oficiales de los lenguajes de programación. 
+Comprobé la información comparándola con diferentes fuentes confiables de internet, como IBM, empresas especializadas en tecnologia y sitios oficiales de los lenguajes de programación. 
 
 
