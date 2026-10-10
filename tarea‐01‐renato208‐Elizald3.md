@@ -167,11 +167,12 @@ El lenguaje más antiguo es FORTRAN, creado en la década de 1950 para facilitar
 
 ### 2. ¿Cuál es el lenguaje más reciente?
 El lenguaje más reciente es Ruby, creado en 1993 con la finalidad de que sea un lenguaje flexible, sencillo y orientado a objetos.
+En general, existen lenguajes más recientes, como Mojo, creado en 2023 y diseñado para la programación de alto rendimiento y la inteligencia artificial.
 
 ### 3. ¿Por qué cree que lenguajes antiguos como COBOL o FORTRAN todavía se utilizan?
 Aun se utilizan porque son estables, confiables y eficientes para determinadas tareas. Ademas, muchos sistemas antiguos aun funcionan con estos lenguajes y reemplazarlos seria algo costoso y complicado.
 
 ### 4. ¿Cómo comprobó que la información encontrada era confiable?
-Comprobé la información comparándola con diferentes fuentes confiables de internet, como IBM, empresas especializadas en tecnologia y sitios oficiales de los lenguajes de programación. 
+Comprobé la información comparándola con diferentes fuentes confiables de internet, como IBM, empresas especializadas en tecnología y sitios oficiales de los lenguajes de programación. 
 
 
